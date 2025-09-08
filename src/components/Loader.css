@@ -1,0 +1,48 @@
+/* ===== Loader Container (normal) ===== */
+.loader-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+  gap: 12px;
+  color: #0077ff;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+/* ===== Loader Fullscreen ===== */
+.loader-fullscreen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.9); /* voile semi-transparent */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #0077ff;
+  font-size: 1.2rem;
+  font-weight: 600;
+  z-index: 9999; /* toujours au-dessus */
+}
+
+/* ===== Loader Animation ===== */
+.loader {
+  width: 48px;
+  height: 48px;
+  border: 5px solid #ddd;
+  border-top: 5px solid #0077ff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+/* Animation */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

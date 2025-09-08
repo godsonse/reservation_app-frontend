@@ -1,0 +1,56 @@
+/* src/pages/SalleDetails.css */
+.salle-details-container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.salle-details-container h1 {
+  margin-bottom: 15px;
+}
+
+.salle-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+}
+
+.salle-actions .btn-reserver {
+  background: #27ae60;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.salle-actions .btn-reserver:hover {
+  background: #1e874b;
+}
+
+.salle-actions .btn-retour {
+  background: #bdc3c7;
+  color: black;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.salle-actions .btn-retour:hover {
+  background: #95a5a6;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .salle-actions {
+    flex-direction: column;
+  }
+
+  .salle-actions button {
+    width: 100%;
+  }
+}
